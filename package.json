@@ -1,5 +1,5 @@
 {
-  "name": "@twodoorsdev/react-native-debugger-mcp",
+  "name": "@iflow-mcp/react-native-debugger-mcp",
   "description": "An MCP server that connects to your React Native application debugger",
   "version": "1.0.0",
   "author": {
@@ -16,14 +16,14 @@
   "module": "main.ts",
   "type": "module",
   "bin": {
-    "react-native-debugger-mcp": "dist/main.js"
+    "react-native-debugger-mcp": "dist/main.cjs"
   },
   "files": [
     "dist"
   ],
   "scripts": {
-    "prebuild": "bun scripts/prebuild.ts",
-    "build": "bun build ./src/main.ts --outdir dist --target node && chmod +x dist/main.js",
+    "prebuild": "~/.bun/bin/bun scripts/prebuild.ts",
+    "build": "~/.bun/bin/bun build ./src/main.ts --outdir dist --target node && chmod +x dist/main.js",
     "start": "bun src/main.ts",
     "test": "bun test",
     "clean": "rm -rf dist",
