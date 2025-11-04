@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 
-import pkg from '../package.json';
+import { readFileSync } from 'fs';
+import { join } from 'path';
+
+// Read package.json safely
+const pkg = JSON.parse(readFileSync(join(__dirname, '../package.json'), 'utf8'));
 
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
